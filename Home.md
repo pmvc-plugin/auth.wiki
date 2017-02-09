@@ -7,4 +7,4 @@ Welcome to the auth wiki!
 * https://github.com/hybridauth/hybridauth/issues/722
 
 ## opauth
-* https://github.com/opauth/opauth
+* https://github.com/opauth/opauth/wiki/List-of-strategies
