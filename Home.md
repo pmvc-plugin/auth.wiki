@@ -1,4 +1,7 @@
 Welcome to the auth wiki!
 
----++ hybridauth
+## hybridauth
 * http://github.com/hybridauth/hybridauth
+
+## If you are starting new project you shouldn't use HybridAuth
+* https://github.com/hybridauth/hybridauth/issues/722
