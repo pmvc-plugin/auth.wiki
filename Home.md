@@ -8,3 +8,6 @@ Welcome to the auth wiki!
 
 ## opauth
 * https://github.com/opauth/opauth/wiki/List-of-strategies
+
+## Account kit
+* https://developers.facebook.com/docs/accountkit/webjs
