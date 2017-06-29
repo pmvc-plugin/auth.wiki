@@ -10,3 +10,4 @@ Welcome to the auth wiki!
 
 ## Account kit
 * https://developers.facebook.com/docs/accountkit/webjs
+* https://github.com/andela-sakande/accountKit
